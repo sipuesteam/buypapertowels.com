@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://buypapertowels.com/sitemap.xml
